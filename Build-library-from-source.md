@@ -1,5 +1,5 @@
-* [Windows Guide](https://github.com/willmh93/bitloop/wiki/Build-library-%26-examples-from-source/_edit#windows)
-* [Linux Guide](https://github.com/willmh93/bitloop/wiki/Build-library-%26-examples-from-source/_edit#linux)
+* [Windows Guide](https://github.com/willmh93/bitloop/wiki/Build-library-from-source#windows)
+* [Linux Guide](https://github.com/willmh93/bitloop/wiki/Build-library-from-source#linux)
 
 ## Windows
 
