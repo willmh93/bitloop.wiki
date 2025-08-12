@@ -9,11 +9,11 @@
     cd bitloop
     scripts\bootstrap.bat
 
-### Umbrella Build (library + examples)
-#### via Visual Studio
+#### Build library + examples
+##### via Visual Studio:
 `Right click "examples" folder` ⇒ `"Open with Visual Studio"`
 
-#### via Native Tools Command Prompt for VS 2022
+##### via Native Tools Command Prompt for VS 2022:
     cd c:\dev\cpp\lib\bitloop
     cmake --preset ninja-debug
     cmake --build --preset ninja-debug
@@ -30,7 +30,7 @@
     bash scripts/bootstrap.sh
     source ~/.bashrc
 
-#### Umbrella Build (library + examples)
+#### Build library + examples
     cmake --preset ninja-debug
     cmake --build --preset ninja-debug
     framework/build/ninja-debug/examples/examples
