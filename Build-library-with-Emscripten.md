@@ -1,10 +1,19 @@
 ## Prerequisites
 
-First, make sure bitloop is [cloned and bootstrapped](https://github.com/willmh93/bitloop/wiki/Build-library-&-examples-from-source-(Windows))
+First, make sure bitloop is [cloned and bootstrapped.](https://github.com/willmh93/bitloop/wiki/Build-library-&-examples-from-source-(Windows))
 
 ## Windows
-
-
+#### Clone emsdk (replace \<LIBS\> with your actual library folder)
+    cd C:\<LIBS>\emsdk
+    git clone https://github.com/emscripten-core/emsdk.git
+#### Install & activate
+    cd emsdk
+    .\emsdk install 3.1.64
+    .\emsdk activate 3.1.64
+#### Add emsdk to PATH environment variable
+1. Open System Properties (or press `Win+R` and run `SystemPropertiesAdvanced`)
+2. Click `Advanced` tab ⇒ `Environment Variables`
+4. Add to PATH: `C:\<LIBS>\emsdk\upstream\emscripten` (replace \<LIBS\> with your actual library folder)
 
 ## Linux
 
